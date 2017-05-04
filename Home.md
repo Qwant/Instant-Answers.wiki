@@ -1,1 +1,1 @@
-Welcome to the Instant-Answers wiki!
+Welcome to Qwant's Open Source hub, the official open-source platform where you can help improve Qwant search results, by contributing to the Instant Answers project.

@@ -1,5 +1,3 @@
-Welcome to Qwant's Open Source hub, the official open-source platform where you can help improve Qwant search results, by contributing to the Instant Answers project.
-
 ### Qwant's Instant Answers
 The Instant Answers project aims at enhancing ******Qwant******'s search engine by providing direct answers to a User's query.
 Our main goal is to provide the most relevant answer in the least amount of time to a User's query. A ribbon at the top of the results page displays what we think is the best answer to the query, when available.

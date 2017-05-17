@@ -2,12 +2,12 @@
 
 Here are a few rules that we recommend following when contributing to Qwant's Instant Answers.
 
-* SIMPLICITY: The more simple and straight forward the IA, the easier it is for us to validate it.
-* CONSISTENCY: Try and be consistent in the code you produce. It will be easier for the reviewer to understand what you tried to accomplish.
-* DOCUMENTATION:
+* **SIMPLICITY**: The more simple and straight forward the IA, the easier it is for us to validate it.
+* **CONSISTENCY**: Try and be consistent in the code you produce. It will be easier for the reviewer to understand what you tried to accomplish.
+* **DOCUMENTATION**:
     * PLEASE comment your code, especially big chunks of code, so our reviewers and next contributors don't feel lost!
     * Do not hesitate to include a README file at the root of your IA
-* OPTIMIZATION: Our goal is to serve the answers to a query as fast as possible. Keep in mind that your IA must be as performant as possible.
+* **OPTIMIZATION**: Our goal is to serve the answers to a query as fast as possible. Keep in mind that your IA must be as performant as possible.
 
 ### Development Cycle
 
@@ -23,7 +23,7 @@ Depending on your IA, if it needs improvements or a re-design, this could take m
 
 ### No idea? Here are some...
 
-We, at Qwant, are full of ideas. Here are a few Instant Answers just in case you needed some inspiration. If you decide to develop one of these ideas, **please create an issue related to this idea by clicking on the "create issue" link**.
+We, at **Qwant**, are full of ideas. Here are a few Instant Answers just in case you needed some inspiration. If you decide to develop one of these ideas, **please create an issue related to this idea by clicking on the "create issue" link**.
 
 Ideas that are not in this list and "easter egg" IAs are of course welcome, but in any case, please create an issue and ask for our input and help before going all in on an idea that might never be accepted.
 

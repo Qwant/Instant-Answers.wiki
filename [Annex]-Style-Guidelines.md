@@ -8,30 +8,45 @@ On Desktop / tablet / mobile, on the page "Results All":
 
 - the width must be responsive (between **640px** and **1200px** for desktop/tablet, **< 640px** for mobile)
 - the height is not fixed, but must not exceed **220px** (on desktop/tablet) and **300px** (on mobile)
-- Examples:
 
-[IMG]
+###### `Example - Desktop`
+[[https://github.com/Qwant/Instant-Answers/blob/master/doc/images/annex_desktop_calc.png]]
+
+[[https://github.com/Qwant/Instant-Answers/blob/master/doc/images/annex_desktop_weather.png]]
+
+###### `Example - Tablet`
+[[https://github.com/Qwant/Instant-Answers/blob/master/doc/images/annex_tablet_calc.png]]
+
+[[https://github.com/Qwant/Instant-Answers/blob/master/doc/images/annex_tablet_weather.png]]
+
+###### `Example - Mobile`
+[[https://github.com/Qwant/Instant-Answers/blob/master/doc/images/annex_mobile_calc.png]]
+
+[[https://github.com/Qwant/Instant-Answers/blob/master/doc/images/annex_mobile_weather.png]]
+
+## Vertical Displaying Dimensions
+
+### Horizontal 
 
 On Desktop and Tablet, on the page "Results Web", if the IA is not meant to be displayed vertically, it'll be placed on top of the results and behave like on the "All results" page, except its width will be 620px maximum.
 
-Examples:
+###### `Example - Desktop`
+[[https://github.com/Qwant/Instant-Answers/blob/master/doc/images/ia_1_example.png]]
 
-[IMG]
+### Vertical
 
 If it's meant to be displayed vertically, it'll have a dedicated column on all pages:
 - the width is fixed to **300px**
 - the height is not fixed, but must be as small as possible to fit in most screens (try to stay below **600px**)
-- Examples:
 
-[IMG]
+###### `Example - Desktop`
+[[https://github.com/Qwant/Instant-Answers/blob/master/doc/images/annex_desktop_weather_web.png]]
 
 ## Typography
 
 - Font: **sans-serif**
 - Font size: **45px** for the main result, **14px** or more for the result's annotations / secondary texts (avoid using em / rem units at all cost)
 - Colors: **#334** for the main result, **#778** or darker for the secondary texts
-
-[IMG]
 
 ## Images, icons
 
@@ -40,8 +55,6 @@ If it's meant to be displayed vertically, it'll have a dedicated column on all p
 - All decorative images must be used as **CSS backgrounds**
 - Significant images (ex: the flags for a flag IA) must be shown with an `<img alt="...">` tag.
 - If you're not sure how to make icons that suit Qwant's theme, you can use this **80*80px** placeholder image and our team will replace it with a proper icon before publishing it.
-
-[IMG + link]
 
 ## Layout
 

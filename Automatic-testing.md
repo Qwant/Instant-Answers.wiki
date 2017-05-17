@@ -1,17 +1,29 @@
 ## Unit test with mocka
-In order to automatically test modules, the Ia project is packed with Mocha framework which is a complete test suite.
 
-### How to run test ?
-one command line : "npm test"
-it will run the mocha test suite with this setup :
-"mocha -R mocha-sinon ./node_modules/.bin/mocha src/modules/**/test/*.js"
+In order to automatically test modules, the IA project bundles the **Mocha** framework, a complete test suite.
 
-### How to add test suite to my module ?
-If a module contain a _test_ folder it will be automatically be tested by the mocha runner.
+### Running the tests
 
-A test for checking expected result using assert (https://nodejs.org/api/assert.html)
+One command line:
 
-`
+```bash
+$ npm test
+```
+
+It will run the mocha test suite with these options:
+
+```bash
+mocha -R mocha-sinon ./node_modules/.bin/mocha src/modules/**/test/*.js
+```
+
+### Implementing the tests
+
+If a module contains a **test/** folder, it will automatically be tested by the mocha runner.
+
+#### Examples
+
+##### Testing for expected result using [assert](https://nodejs.org/api/assert.html)
+```node
 describe('Calculator', function() {
    it('Respond with matching records (3x2 = 6)', function(done) {
 	let resultPromise = Calculator.getData(['3*2']);
@@ -22,11 +34,13 @@ describe('Calculator', function() {
 		done(error)
 	})
 });
-`
+```
 
-A test for checking error handling 
-note that mocha function done without parameter correspond to a success and with a parameter is an error
-`
+##### Testing for error handling 
+
+Note: the done function without parameter corresponds to a success and with a parameter is an error
+
+```node
 it('Handling error', function(done) {
 	let resultPromise = Calculator.getData(['3****2']);
 	resultPromise.then((result) => {
@@ -35,26 +49,21 @@ it('Handling error', function(done) {
 		done()
 	})
 });
-
-`
-
-For complete mocha feature list check mocha website 
-https://mochajs.org
-
-For complete documentation check mocha wiki : 
-https://github.com/mochajs/mocha/wiki
+```
 
 ### How To mock data
-Proxyquire make dynamic injection of mock inside tested module
 
-You can inject mock module by require them using proxiquire and pass along mock module
-`
+**Proxyquire** injects dynamically your mock inside the module to test. You can inject a mock into a module by requiring the module using proxiquire and passing along the mock to use.
+
+```node
 const geoSolver = proxyquire('../geocoder/geo_solver', {'elasticsearch':elasticMock});
-`
+```
 
-For complete documentation check proxiquire github : https://github.com/thlorenz/proxyquire
+### Links related
 
-
-### global mock
-*v1.1*
-I18n class is setup by the app, so it's easier to use a mock of our i18n class that manage _() & _n() methods
+* For a complete Mocha feature list, check mocha's website 
+    * [https://mochajs.org](https://mochajs.org)
+* For a complete documentation, check mocha's wiki
+    * [https://github.com/mochajs/mocha/wiki](https://github.com/mochajs/mocha/wiki)
+* For a complete documentation, check proxiquire's github 
+    * [https://github.com/thlorenz/proxyquire](https://github.com/thlorenz/proxyquire)

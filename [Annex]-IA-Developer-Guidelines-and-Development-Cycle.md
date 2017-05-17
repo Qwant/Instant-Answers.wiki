@@ -1,8 +1,31 @@
-TODO: expliquer les principes à respecter pour une bonne IA (simplicité tout ça)
+### Developer Guidelines
 
-TODO: expliquer notre processus après un merge request et un délai de réponse indicatif
+Here are a few rules that we recommend following when contributing to Qwant's Instant Answers.
 
-TODO: expliquer comment soumettre une idée d'IA (via un ticket github), et fournir une liste d'idées pas encore développées:
+* SIMPLICITY: The more simple and straight forward the IA, the easier it is for us to validate it.
+* CONSISTENCY: Try and be consistent in the code you produce. It will be easier for the reviewer to understand what you tried to accomplish.
+* DOCUMENTATION:
+    * PLEASE comment your code, especially big chunks of code, so our reviewers and next contributors don't feel lost!
+    * Do not hesitate to include a README file at the root of your IA
+* OPTIMIZATION: Our goal is to serve the answers to a query as fast as possible. Keep in mind that your IA must be as performant as possible.
+
+### Development Cycle
+
+#### Before submitting
+
+Create an issue for your IA idea. This will help us keep track of the IA development and help you along the way.
+
+#### After submitting
+
+After submitting your contribution to us, your work is going to go through a few sets of validation and testing. 
+
+Depending on your IA, if it needs improvements or a re-design, this could take more or less time. You will be contacted as soon as your IA is accepted (or rejected).
+
+### No idea? Here are some...
+
+We, at Qwant, are full of ideas. Here are a few Instant Answers just in case you needed some inspiration. If you decide to develop one of these ideas, **please create an issue related to this idea by clicking on the "create issue" link**.
+
+Ideas that are not in this list and "easter egg" IAs are of course welcome, but in any case, please create an issue and ask for our input and help before going all in on an idea that might never be accepted.
 
 | Idea | Issue |
 | --- | --- |
@@ -73,5 +96,3 @@ TODO: expliquer comment soumettre une idée d'IA (via un ticket github), et four
 | Today's (or a given day's) is the international day of ... | [create issue](https://github.com/Qwant/Instant-Answers/issues/new?title=%5Bnew%20IA%5D%20insert%20title%20here) |
 | Current moon | [create issue](https://github.com/Qwant/Instant-Answers/issues/new?title=%5Bnew%20IA%5D%20insert%20title%20here) |
 | Birthdate <=> Zodiacal sign | [create issue](https://github.com/Qwant/Instant-Answers/issues/new?title=%5Bnew%20IA%5D%20insert%20title%20here) |
-
-Ideas not in this list and "easter egg" IAs are also possible, but first, please create an issue and ask for our approval before developing it.

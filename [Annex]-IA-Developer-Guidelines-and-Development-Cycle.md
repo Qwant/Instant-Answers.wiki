@@ -95,4 +95,4 @@ Ideas that are not in this list and "easter egg" IAs are of course welcome, but 
 | Current moon | [create issue](https://github.com/Qwant/Instant-Answers/issues/new?title=%5Bnew%20IA%5D%20insert%20title%20here) |
 | Today's (or a given day's) is the international day of ... | [create issue](https://github.com/Qwant/Instant-Answers/issues/new?title=%5Bnew%20IA%5D%20insert%20title%20here) |
 | Current moon | [create issue](https://github.com/Qwant/Instant-Answers/issues/new?title=%5Bnew%20IA%5D%20insert%20title%20here) |
-| Birthdate <=> Zodiacal sign | [create issue](https://github.com/Qwant/Instant-Answers/issues/new?title=%5Bnew%20IA%5D%20insert%20title%20here) |
+| Birthdate <=> Zodiacal sign / Chinese sign | [create issue](https://github.com/Qwant/Instant-Answers/issues/new?title=%5Bnew%20IA%5D%20insert%20title%20here) |

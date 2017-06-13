@@ -24,24 +24,6 @@ On Desktop / tablet / mobile, on the page "Results All":
 
 [[https://github.com/Qwant/Instant-Answers/blob/master/doc/images/annex_mobile_weather.png]]
 
-## Vertical Displaying Dimensions
-
-### Horizontal 
-
-On Desktop and Tablet, on the page "Results Web", if the IA is not meant to be displayed vertically, it'll be placed on top of the results and behave like on the "All results" page, except its width will be 620px maximum.
-
-###### `Example - Desktop`
-[[https://github.com/Qwant/Instant-Answers/blob/master/doc/images/ia_1_example.png]]
-
-### Vertical
-
-If it's meant to be displayed vertically, it'll have a dedicated column on all pages:
-- the width is fixed to **300px**
-- the height is not fixed, but must be as small as possible to fit in most screens (try to stay below **600px**)
-
-###### `Example - Desktop`
-[[https://github.com/Qwant/Instant-Answers/blob/master/doc/images/annex_desktop_weather_web.png]]
-
 ## Typography
 
 - Font: **sans-serif**

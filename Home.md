@@ -20,6 +20,7 @@ There are several tutorials available in this documentation to help you contribu
 * [Tutorial 1: Random Generator](https://github.com/Qwant/Instant-Answers/wiki/5.1.-Tutorial-1:-Random-generator)
 * [Tutorial 2: Country Flags](https://github.com/Qwant/Instant-Answers/wiki/5.2.-Tutorial-2:-Country-flags)
 * [Tutorial 3: Enhancing an existing IA (Encryption)](https://github.com/Qwant/Instant-Answers/wiki/5.3.-Tutorial-3:-Enhancing-an-existing-IA-(Encryption))
+* [Tutorial 4: Call an API](https://github.com/Qwant/Instant-Answers/wiki/5.4.-Tutorial-4:-Call-an-API)
 
 ### Contact Us
 [Contact Form](https://about.qwant.com/contact/)

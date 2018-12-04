@@ -1,3 +1,5 @@
+# Qwant Instant Answers 4.0.0
+
 The Instant Answers project aims at enhancing **Qwant**'s search engine by providing direct answers to a User's query.
 Our main goal is to provide the most relevant answer in the least amount of time to a User's query. A ribbon at the top of the results page displays what we think is the best answer to the query, when available.
 There are several modules already serving Instant Answers.
@@ -5,7 +7,6 @@ There are several modules already serving Instant Answers.
 ###### `Example - Qwant.com`
 [[https://github.com/Qwant/Instant-Answers/blob/master/doc/images/ia_1_example.png]]
 
-Here, our _IA solver_ guessed that the query was calling for a calculation and answered right away with the right result by calling the _Calculator_ module.
 Qwant has already developed several Instant Answers modules, and decided to open them to contributions. **Your help is appreciated!**
 You can help improve Qwant's Instant Answers through different actions:
 * Improving the existing Instant Answers modules
@@ -17,10 +18,10 @@ You can help improve Qwant's Instant Answers through different actions:
 There are several tutorials available in this documentation to help you contribute to Instant Answers, whether you are a beginner or an experienced programmer.
 
 **Tutorials**
-* [Tutorial 1: Random Generator](https://github.com/Qwant/Instant-Answers/wiki/5.1.-Tutorial-1:-Random-generator)
-* [Tutorial 2: Country Flags](https://github.com/Qwant/Instant-Answers/wiki/5.2.-Tutorial-2:-Country-flags)
-* [Tutorial 3: Enhancing an existing IA (Encryption)](https://github.com/Qwant/Instant-Answers/wiki/5.3.-Tutorial-3:-Enhancing-an-existing-IA-(Encryption))
-* [Tutorial 4: Call an API](https://github.com/Qwant/Instant-Answers/wiki/5.4.-Tutorial-4:-Call-an-API)
+* [Tutorial 1: Random Generator](https://github.com/Qwant/Instant-Answers/wiki/5.1.-Tutorial-1---Random-generator)
+* [Tutorial 2: Country Flags](https://github.com/Qwant/Instant-Answers/wiki/5.2.-Tutorial-2---Country-flags)
+* [Tutorial 3: Enhancing an existing IA (Encryption)](https://github.com/Qwant/Instant-Answers/wiki/5.3.-Tutorial-3---Enhancing-an-existing-IA-(Encryption))
+* [Tutorial 4: Call an API](https://github.com/Qwant/Instant-Answers/wiki/5.4.-Tutorial-4---Call-an-API)
 
 ### Contact Us
 [Contact Form](https://about.qwant.com/contact/)

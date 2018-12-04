@@ -4,31 +4,11 @@ Instant Answers can have different formats depending on the page or the device t
 
 Each Instant Answer only has one HTML template and one CSS file, but they can use specific classes to have different styles on each device / page.
 
-On Desktop / tablet / mobile, on the page "Results All":
-
-- the width must be responsive (between **640px** and **1200px** for desktop/tablet, **< 640px** for mobile)
-- the height is not fixed, but must not exceed **220px** (on desktop/tablet) and **300px** (on mobile)
-
-###### `Example - Desktop`
-[[https://github.com/Qwant/Instant-Answers/blob/master/doc/images/annex_desktop_calc.png]]
-
-[[https://github.com/Qwant/Instant-Answers/blob/master/doc/images/annex_desktop_weather.png]]
-
-###### `Example - Tablet`
-[[https://github.com/Qwant/Instant-Answers/blob/master/doc/images/annex_tablet_calc.png]]
-
-[[https://github.com/Qwant/Instant-Answers/blob/master/doc/images/annex_tablet_weather.png]]
-
-###### `Example - Mobile`
-[[https://github.com/Qwant/Instant-Answers/blob/master/doc/images/annex_mobile_calc.png]]
-
-[[https://github.com/Qwant/Instant-Answers/blob/master/doc/images/annex_mobile_weather.png]]
-
 ## Typography
 
-- Font: **sans-serif**
-- Font size: **45px** for the main result, **14px** or more for the result's annotations / secondary texts (avoid using em / rem units at all cost)
-- Colors: **#334** for the main result, **#778** or darker for the secondary texts
+- Font family: **Asap, 'Segoe UI', 'Helvetica', 'Droid Sans', sans-serif**
+- Font size: max. **48px** for the main result, min. **14px** or more for the result's annotations / secondary texts (avoid using em / rem units at all cost)
+- Colors: **#353c52** for the main result, **#5c6f84** or darker for the secondary texts
 
 ## Images, icons
 
@@ -36,7 +16,7 @@ On Desktop / tablet / mobile, on the page "Results All":
 - PNGs and JPGs must be crushed with https://tinypng.com/ / https://tinyjpg.com/
 - All decorative images must be used as **CSS backgrounds**
 - Significant images (ex: the flags for a flag IA) must be shown with an `<img alt="...">` tag.
-- If you're not sure how to make icons that suit Qwant's theme, you can use this **80*80px** placeholder image and our team will replace it with a proper icon before publishing it.
+- If you're not sure how to make icons that suit Qwant's theme, you can use a placeholder image and our team will replace it with a proper icon before publishing it.
 
 ## Layout
 
@@ -59,7 +39,7 @@ Example:
 Your CSS code must not target anything outside of the IA container
 
 Examples:
-The page body with `body{...}`, all the links with `a{...}`...
+entire pages body with `body{...}`, all links with `a{...}`...
 
 ## Pixel ratio
 If you use 1x- and 2x- background images, the "2x" ones must be used via this media query:

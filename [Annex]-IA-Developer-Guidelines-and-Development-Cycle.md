@@ -2,7 +2,7 @@
 
 Here are a few rules that we recommend following when contributing to Qwant's Instant Answers.
 
-* **SIMPLICITY**: The more simple and straight forward the IA, the easier it is for us to validate it.
+* **SIMPLICITY**: The more simple and straightforward the IA, the easier it is for us to validate it.
 * **CONSISTENCY**: Try and be consistent in the code you produce. It will be easier for the reviewer to understand what you tried to accomplish.
 * **DOCUMENTATION**:
     * PLEASE comment your code, especially big chunks of code, so our reviewers and next contributors don't feel lost!
@@ -21,7 +21,7 @@ After submitting your contribution to us, your work is going to go through a few
 
 Depending on your IA, if it needs improvements or a re-design, this could take more or less time. You will be contacted as soon as your IA is accepted (or rejected).
 
-### No idea? Here are some...
+### No idea? Here's some...
 
 We, at **Qwant**, are full of ideas. Here are a few Instant Answers just in case you needed some inspiration. If you decide to develop one of these ideas, **please create an issue related to this idea by clicking on the "create issue" link**.
 
@@ -31,9 +31,7 @@ Ideas that are not in this list and "easter egg" IAs are of course welcome, but 
 | --- | --- |
 | Emergency numbers | [create&nbsp;issue](https://github.com/Qwant/Instant-Answers/issues/new?title=%5Bnew%20IA%5D%20insert%20title%20here) |
 | JSON/XML beautifier | [create issue](https://github.com/Qwant/Instant-Answers/issues/new?title=%5Bnew%20IA%5D%20insert%20title%20here) |
-| What day of the week is a given date | [create issue](https://github.com/Qwant/Instant-Answers/issues/new?title=%5Bnew%20IA%5D%20insert%20title%20here) |
 | How much time until a given date | [create issue](https://github.com/Qwant/Instant-Answers/issues/new?title=%5Bnew%20IA%5D%20insert%20title%20here) |
-| Current week number | [create issue](https://github.com/Qwant/Instant-Answers/issues/new?title=%5Bnew%20IA%5D%20insert%20title%20here) |
 | Is ... a leap year ? / Next leap year | [create issue](https://github.com/Qwant/Instant-Answers/issues/new?title=%5Bnew%20IA%5D%20insert%20title%20here) |
 | National off days this year (jours fériés) | [create issue](https://github.com/Qwant/Instant-Answers/issues/new?title=%5Bnew%20IA%5D%20insert%20title%20here) |
 | post-it (small text saved on localstorage) | [create issue](https://github.com/Qwant/Instant-Answers/issues/new?title=%5Bnew%20IA%5D%20insert%20title%20here) |
@@ -60,7 +58,6 @@ Ideas that are not in this list and "easter egg" IAs are of course welcome, but 
 | Base conversion (math) | [create issue](https://github.com/Qwant/Instant-Answers/issues/new?title=%5Bnew%20IA%5D%20insert%20title%20here) |
 | Binary operators cheat sheet | [create issue](https://github.com/Qwant/Instant-Answers/issues/new?title=%5Bnew%20IA%5D%20insert%20title%20here) |
 | Braille / Morse translators | [create issue](https://github.com/Qwant/Instant-Answers/issues/new?title=%5Bnew%20IA%5D%20insert%20title%20here) |
-| Caesar's cypher | [create issue](https://github.com/Qwant/Instant-Answers/issues/new?title=%5Bnew%20IA%5D%20insert%20title%20here) |
 | Remarkable constants in Math / Science | [create issue](https://github.com/Qwant/Instant-Answers/issues/new?title=%5Bnew%20IA%5D%20insert%20title%20here) |
 | Remarkable formulas | [create issue](https://github.com/Qwant/Instant-Answers/issues/new?title=%5Bnew%20IA%5D%20insert%20title%20here) |
 | SI units cheat sheet | [create issue](https://github.com/Qwant/Instant-Answers/issues/new?title=%5Bnew%20IA%5D%20insert%20title%20here) |

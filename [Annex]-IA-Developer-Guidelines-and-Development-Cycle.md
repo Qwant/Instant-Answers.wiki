@@ -33,7 +33,7 @@ Ideas that are not in this list and "easter egg" IAs are of course welcome, but 
 | JSON/XML beautifier | [create issue](https://github.com/Qwant/Instant-Answers/issues/new?title=%5Bnew%20IA%5D%20insert%20title%20here) |
 | How much time until a given date | [create issue](https://github.com/Qwant/Instant-Answers/issues/new?title=%5Bnew%20IA%5D%20insert%20title%20here) |
 | Is ... a leap year ? / Next leap year | [create issue](https://github.com/Qwant/Instant-Answers/issues/new?title=%5Bnew%20IA%5D%20insert%20title%20here) |
-| National off days this year (jours fériés) | [create issue](https://github.com/Qwant/Instant-Answers/issues/new?title=%5Bnew%20IA%5D%20insert%20title%20here) |
+| National off days this year (public holidays) | [create issue](https://github.com/Qwant/Instant-Answers/issues/new?title=%5Bnew%20IA%5D%20insert%20title%20here) |
 | post-it (small text saved on localstorage) | [create issue](https://github.com/Qwant/Instant-Answers/issues/new?title=%5Bnew%20IA%5D%20insert%20title%20here) |
 | RegEx tester | [create issue](https://github.com/Qwant/Instant-Answers/issues/new?title=%5Bnew%20IA%5D%20insert%20title%20here) |
 | RegEx cheat sheet | [create issue](https://github.com/Qwant/Instant-Answers/issues/new?title=%5Bnew%20IA%5D%20insert%20title%20here) |
@@ -66,7 +66,6 @@ Ideas that are not in this list and "easter egg" IAs are of course welcome, but 
 | Emoji dictionary | [create issue](https://github.com/Qwant/Instant-Answers/issues/new?title=%5Bnew%20IA%5D%20insert%20title%20here) |
 | Factors of a given number | [create issue](https://github.com/Qwant/Instant-Answers/issues/new?title=%5Bnew%20IA%5D%20insert%20title%20here) |
 | GUIS generator | [create issue](https://github.com/Qwant/Instant-Answers/issues/new?title=%5Bnew%20IA%5D%20insert%20title%20here) |
-| HTTP codes | [create issue](https://github.com/Qwant/Instant-Answers/issues/new?title=%5Bnew%20IA%5D%20insert%20title%20here) |
 | Loan / interest simulator | [create issue](https://github.com/Qwant/Instant-Answers/issues/new?title=%5Bnew%20IA%5D%20insert%20title%20here) |
 | Lorem ipsum | [create issue](https://github.com/Qwant/Instant-Answers/issues/new?title=%5Bnew%20IA%5D%20insert%20title%20here) |
 | Lorem ipsum image (placeholder image of a given size generator) | [create issue](https://github.com/Qwant/Instant-Answers/issues/new?title=%5Bnew%20IA%5D%20insert%20title%20here) |
@@ -75,11 +74,9 @@ Ideas that are not in this list and "easter egg" IAs are of course welcome, but 
 | QR code	generator | [create issue](https://github.com/Qwant/Instant-Answers/issues/new?title=%5Bnew%20IA%5D%20insert%20title%20here) |
 | Convert text / number / file in binary or hexa | [create issue](https://github.com/Qwant/Instant-Answers/issues/new?title=%5Bnew%20IA%5D%20insert%20title%20here) |
 | Pomodoro Timer | [create issue](https://github.com/Qwant/Instant-Answers/issues/new?title=%5Bnew%20IA%5D%20insert%20title%20here) |
-| Time for cooking eggs (dur, mollet, à la coque...) | [create issue](https://github.com/Qwant/Instant-Answers/issues/new?title=%5Bnew%20IA%5D%20insert%20title%20here) |
+| Time for cooking eggs (hard-boiled, soft-boiled, boiled...) | [create issue](https://github.com/Qwant/Instant-Answers/issues/new?title=%5Bnew%20IA%5D%20insert%20title%20here) |
 | Characteristics of a chemical element (atomic number, mass, isotopes, electron layers, type, abbr...) | [create issue](https://github.com/Qwant/Instant-Answers/issues/new?title=%5Bnew%20IA%5D%20insert%20title%20here) |
 | LaTex interpreter | [create issue](https://github.com/Qwant/Instant-Answers/issues/new?title=%5Bnew%20IA%5D%20insert%20title%20here) |
-| my IP | [create issue](https://github.com/Qwant/Instant-Answers/issues/new?title=%5Bnew%20IA%5D%20insert%20title%20here) |
-| my user agent | [create issue](https://github.com/Qwant/Instant-Answers/issues/new?title=%5Bnew%20IA%5D%20insert%20title%20here) |
 | Solar system | [create issue](https://github.com/Qwant/Instant-Answers/issues/new?title=%5Bnew%20IA%5D%20insert%20title%20here) |
 | Current timestamp / timestamp of a given date | [create issue](https://github.com/Qwant/Instant-Answers/issues/new?title=%5Bnew%20IA%5D%20insert%20title%20here) |
 | Cheat sheet history/geography | [create issue](https://github.com/Qwant/Instant-Answers/issues/new?title=%5Bnew%20IA%5D%20insert%20title%20here) |
@@ -87,9 +84,30 @@ Ideas that are not in this list and "easter egg" IAs are of course welcome, but 
 | City <=> postal code (France?) | [create issue](https://github.com/Qwant/Instant-Answers/issues/new?title=%5Bnew%20IA%5D%20insert%20title%20here) |
 | Department numbers (France?) | [create issue](https://github.com/Qwant/Instant-Answers/issues/new?title=%5Bnew%20IA%5D%20insert%20title%20here) |
 | How many kisses to say hello by department (France?) | [create issue](https://github.com/Qwant/Instant-Answers/issues/new?title=%5Bnew%20IA%5D%20insert%20title%20here) |
-| "jours ouvrés / ouvrables" for a given year | [create issue](https://github.com/Qwant/Instant-Answers/issues/new?title=%5Bnew%20IA%5D%20insert%20title%20here) |
-| GPS coordinates decmial <=> degrees (whatsmygps.com) | [create issue](https://github.com/Qwant/Instant-Answers/issues/new?title=%5Bnew%20IA%5D%20insert%20title%20here) |
+| working days for a given year | [create issue](https://github.com/Qwant/Instant-Answers/issues/new?title=%5Bnew%20IA%5D%20insert%20title%20here) |
+| GPS coordinates decimal <=> degrees (whatsmygps.com) | [create issue](https://github.com/Qwant/Instant-Answers/issues/new?title=%5Bnew%20IA%5D%20insert%20title%20here) |
 | Current moon | [create issue](https://github.com/Qwant/Instant-Answers/issues/new?title=%5Bnew%20IA%5D%20insert%20title%20here) |
 | Today's (or a given day's) is the international day of ... | [create issue](https://github.com/Qwant/Instant-Answers/issues/new?title=%5Bnew%20IA%5D%20insert%20title%20here) |
 | Current moon | [create issue](https://github.com/Qwant/Instant-Answers/issues/new?title=%5Bnew%20IA%5D%20insert%20title%20here) |
 | Birthdate <=> Zodiacal sign / Chinese sign | [create issue](https://github.com/Qwant/Instant-Answers/issues/new?title=%5Bnew%20IA%5D%20insert%20title%20here) |
+
+| Idea | API | Issue |
+| --- | --- | --- |
+| Cryptocurrency historical data (daily rates) | [Cryptocompare](https://min-api.cryptocompare.com/#) | [create&nbsp;issue](https://github.com/Qwant/Instant-Answers/issues/new?title=%5Bnew%20IA%5D%20insert%20title%20here) |
+| Cryptocurrency prices | [CoinMarketCap](https://coinmarketcap.com/api/) | [create&nbsp;issue](https://github.com/Qwant/Instant-Answers/issues/new?title=%5Bnew%20IA%5D%20insert%20title%20here) |
+| Cryptocurrency exchange volumes | [Cryptonator](https://www.cryptonator.com/api/) | [create&nbsp;issue](https://github.com/Qwant/Instant-Answers/issues/new?title=%5Bnew%20IA%5D%20insert%20title%20here) |
+| Have i been pwned? | [HaveIBeenPwned](https://haveibeenpwned.com/API/v3) | [create&nbsp;issue](https://github.com/Qwant/Instant-Answers/issues/new?title=%5Bnew%20IA%5D%20insert%20title%20here) |
+| Synonyms | [Words](https://www.wordsapi.com/) | [create&nbsp;issue](https://github.com/Qwant/Instant-Answers/issues/new?title=%5Bnew%20IA%5D%20insert%20title%20here) |
+| Reverse phone number | [Whitepages Pro](https://pro.whitepages.com/developer/documentation/api-overview/#tag/Reverse-Phone-API)  | [create&nbsp;issue](https://github.com/Qwant/Instant-Answers/issues/new?title=%5Bnew%20IA%5D%20insert%20title%20here) |
+| Clash Royale Game Information | [Clash Royale](https://developer.clashroyale.com/#/)  | [create&nbsp;issue](https://github.com/Qwant/Instant-Answers/issues/new?title=%5Bnew%20IA%5D%20insert%20title%20here) |
+| E-sports games and results | [PandaScore](https://developers.pandascore.co/)  | [create&nbsp;issue](https://github.com/Qwant/Instant-Answers/issues/new?title=%5Bnew%20IA%5D%20insert%20title%20here) |
+| Pokémon Information | [Pokéapi](https://pokeapi.co/)  | [create&nbsp;issue](https://github.com/Qwant/Instant-Answers/issues/new?title=%5Bnew%20IA%5D%20insert%20title%20here) |
+| Open APIs that deliver services in or regarding Iceland | [Icelandic APIs](http://docs.apis.is/)  | [create&nbsp;issue](https://github.com/Qwant/Instant-Answers/issues/new?title=%5Bnew%20IA%5D%20insert%20title%20here) |
+| Chuck Norris facts (EN) | [ChuckNorris.io](https://api.chucknorris.io/) | [create&nbsp;issue](https://github.com/Qwant/Instant-Answers/issues/new?title=%5Bnew%20IA%5D%20insert%20title%20here) |
+| NBA | [NBASense](http://nbasense.com/nba-api/) | [create&nbsp;issue](https://github.com/Qwant/Instant-Answers/issues/new?title=%5Bnew%20IA%5D%20insert%20title%20here) |
+| Heartstone | [HeartstoneAPI](https://hearthstoneapi.com) | [create&nbsp;issue](https://github.com/Qwant/Instant-Answers/issues/new?title=%5Bnew%20IA%5D%20insert%20title%20here) |
+| Songs Lyrics | [MusixMatch](https://developer.musixmatch.com) | [create&nbsp;issue](https://github.com/Qwant/Instant-Answers/issues/new?title=%5Bnew%20IA%5D%20insert%20title%20here) |
+| Cocktails | [TheCocktailDB](https://www.thecocktaildb.com/api.php) | [create&nbsp;issue](https://github.com/Qwant/Instant-Answers/issues/new?title=%5Bnew%20IA%5D%20insert%20title%20here) |
+| Beer | [OpenBeerDB](https://openbeerdb.com), [OpenBeerDB Github](https://openbeer.github.io/) | [create&nbsp;issue](https://github.com/Qwant/Instant-Answers/issues/new?title=%5Bnew%20IA%5D%20insert%20title%20here) |
+
+
